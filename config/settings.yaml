@@ -1,0 +1,10 @@
+ 
+ environment: test
+browser: chrome
+headless: false
+timeout: 10
+base_url: "https://the-internet.herokuapp.com"
+screenshots_on_failure: true
+reports_dir: "reports"
+logs_dir: "logs"
+test_data_dir: "test_data"
